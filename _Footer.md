@@ -1,4 +1,4 @@
-Still in progress!
-Have an idea?
+[Return to home page](https://github.com/LeMoonStar/CCApt/wiki/Home)
+> Have an idea?
 Send it to webmaster@unitcore.de!
 Thank you!

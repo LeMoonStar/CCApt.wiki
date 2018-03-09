@@ -3,9 +3,9 @@
 ### CCApt
 
 # format
- _text_ = needed
- [Text] = optional
- CCApt = programm pfad
+ * _text_ = needed
+ * [Text] = optional
+ * CCApt = programm pfad
 
 # Commands
  * CCApt install _programmname_ [serveradress] --installes a programm from standard servers or from a optional server.

@@ -1,4 +1,4 @@
 ### CCApt-Server
 
-##Setup your server
-[Coming soon]
+## Setup your server
+> [Coming soon]

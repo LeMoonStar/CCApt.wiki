@@ -2,3 +2,4 @@
 
 ## Setup your server
 > [Coming soon]
+* Test

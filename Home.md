@@ -7,4 +7,4 @@ Welcome to the CCApt wiki!
 
 ## German(Deutsch):
 * [Client](https://github.com/LeMoonStar/CCApt/wiki/Client-German)
-* [Client](https://github.com/LeMoonStar/CCApt/wiki/Client-German)
+* [CCApt-Server](https://github.com/LeMoonStar/CCApt/wiki/Server-German)

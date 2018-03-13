@@ -2,4 +2,4 @@
 
 ***
 
-Please wait for the first ofical version!
+> Please wait for the first offical version!

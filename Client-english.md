@@ -1,6 +1,8 @@
-[Planed]
+
 
 ### CCApt
+
+[How to install](https://github.com/LeMoonStar/CCApt/wiki/Instalation-english)
 
 # format
  * `<text>` = needed

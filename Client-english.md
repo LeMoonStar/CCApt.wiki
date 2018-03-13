@@ -2,7 +2,7 @@
 
 ### CCApt
 
-[How to install](https://github.com/LeMoonStar/CCApt/wiki/Instalation-english)
+[How to install](https://github.com/LeMoonStar/CCApt/wiki/Installation-english)
 
 # format
  * `<text>` = needed

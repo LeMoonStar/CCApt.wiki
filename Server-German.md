@@ -2,7 +2,7 @@
 
 ## Setup eines eigenen Servers
 
-Zuerst müssen Sie Ihr lua-Skript hochladen, das Sie über CCApt dowmloaden wollen!                           
+Zuerst müssen Sie Ihr lua-Skript hochladen, das Sie über CCApt dowmloaden wollen!                
 In unserem Fall CCApt.lua wir laden es in `var/www/html/projects/CCApt/CCApt.lua` für unseren Apache 2 Webserver hoch.
 
 Nun müssen wir die Installations-Info-Datei erstellen.                     
@@ -13,7 +13,7 @@ In unserer Datei steht folgender Text:
 ***
   
              
-`<Files> `               
+`<files> `               
 `Projects/CCApt/CCApt.lua`            
 `<dependenies>`            
 `<script>`

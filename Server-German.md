@@ -14,7 +14,7 @@ In unserer Datei steht folgender Text:
   
              
 `<files> `               
-`Projects/CCApt/CCApt.lua`            
+`Projects/CCApt/CCApt.lua CCApt.lua`            
 `<dependenies>`            
 `<script>`
 

@@ -1,7 +1,7 @@
 
-CCApt
+[Installation](https://github.com/LeMoonStar/CCApt/wiki/Instalation-German)
 
-# Format
+## Format
  * `<text>` = erforderlich
  * `[Text]` = optional
  * `CCApt` = Programm pfad

@@ -1,5 +1,5 @@
 
-[Installation](https://github.com/LeMoonStar/CCApt/wiki/Instalation-German)
+[Installation](https://github.com/LeMoonStar/CCApt/wiki/Installation-German)
 
 ## Format
  * `<text>` = erforderlich
